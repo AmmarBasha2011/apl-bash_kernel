@@ -1,20 +1,20 @@
 {
-  "name": "bash_kernel",
-  "package": "bash_kernel",
-  "version": "1.0.0",
-  "title": "مكتبة bash_kernel — مكتبة bash_kernel للغة APL للغة APL",
-  "description": "مكتبة bash_kernel للغة APL. كلمات عربية للغة APL تلف حزمة bash_kernel.",
-  "entry": "bash_kernel_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bash_kernel"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bash_kernel"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bash_kernel"
+ "name": "bash_kernel",
+ "package": "bash_kernel",
+ "version": "1.0.0",
+ "title": "مكتبة bash_kernel للغة APL",
+ "description": "مكتبة bash_kernel للغة APL. كلمات عربية للغة APL تلف حزمة bash_kernel.",
+ "entry": "bash_kernel_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bash_kernel"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bash_kernel"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bash_kernel"
 }
