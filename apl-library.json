@@ -3,7 +3,7 @@
  "package": "bash_kernel",
  "version": "1.0.0",
  "title": "مكتبة bash_kernel للغة APL",
- "description": "مكتبة bash_kernel للغة APL. كلمات عربية للغة APL تلف حزمة bash_kernel.",
+ "description": "تشغيل bash داخل Jupyter بأسماء عربية: بناء الأوامر وعرض المخرجات في الصفحة.",
  "entry": "bash_kernel_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
